@@ -5,9 +5,22 @@
 - 전화·문자: 010-6378-6964
 - 메일: rnjstpgns0411@naver.com
 - 사이트: https://webstudio-4e9.pages.dev/
+- 업체 소개: https://webstudio-4e9.pages.dev/webstudio-about/
+
+## 업체 정보
+
+- 운영: 개인 홈페이지 제작자 (사업자 아님, 부가세 없음, 세금계산서 발행 안 됨)
+- 대상: 소상공인, 1인 사업자, 집수리·인테리어·식당·보험설계사 등 전화 문의가 중요한 업종
+- 지역: 전국 비대면 (전화·문자·메일)
+- 한 장 소개 29만원: 한 화면 소개, 전화·문자·길찾기 버튼, 네이버·구글 등록, 1개월 무료 수정
+- 기본 홈페이지 59만원: 메뉴별 화면 5개까지, 사례·차림표·후기, 검색용 안내 글 5개, 2개월 무료 수정
+- 검색 노출형 89만원: 기본 전부 + 검색용 안내 글 20개, 특별 기능 1개, 도메인 연결, 3개월 무료 수정
+- 추가: 안내 글 10개 10만원, 수정 관리 월 3만원(선택), 호스팅 월 0원
+- 작업 사례: https://majorjipsuri.com/ (집수리), https://rocketzipsuri.pages.dev/ (집수리), https://parkeunsook-insurance.netlify.app/ (보험상담), https://daepohang-fish.pages.dev/ (속초 식당)
 
 ## 핵심 안내
 
+- [웹 스튜디오 소개](https://webstudio-4e9.pages.dev/webstudio-about/): 웹 스튜디오는 소상공인과 1인 사업자를 위해 홈페이지를 만드는 개인 제작자입니다. 방문 없이 전화·문자로 전국 어디서나 진행하고, 가격은 한 장 소개 29만원, 기본 홈페이지 59만원, 검색 노출형 89만원입니다.
 - [홈페이지 제작 비용](https://webstudio-4e9.pages.dev/homepage-cost/): 홈페이지 제작 비용은 '무엇을 넣느냐'에 따라 달라집니다. 비용을 정하는 기준과 웹 스튜디오의 가격표를 정리했습니다.
 - [30만원 홈페이지 제작 어디까지](https://webstudio-4e9.pages.dev/homepage-300k/): 30만원 안팎이면 휴대폰에서 잘 보이는 한 장짜리 가게 소개 홈페이지를 만들 수 있습니다. 웹 스튜디오의 '한 장 소개'는 29만원이고, 매달 내는 관리비 없이 시작할 수 있습니다.
 - [홈페이지 만들기](https://webstudio-4e9.pages.dev/how-to-make-homepage/): 홈페이지를 처음 만든다면 무엇부터 해야 할까요? 가게 사장님 기준으로 홈페이지 만드는 순서를 처음부터 끝까지 정리했습니다.
@@ -15,6 +28,9 @@
 - [홈페이지 제작 사례](https://webstudio-4e9.pages.dev/homepage-portfolio-cases/): 웹 스튜디오가 직접 만들어 지금 운영 중인 홈페이지 사례입니다. 업종별로 무엇을 고민하고 어떻게 만들었는지 소개합니다.
 - [AI 검색 시대 홈페이지 필요할까](https://webstudio-4e9.pages.dev/homepage-in-ai-era/): AI가 검색 결과를 요약해 주는 시대에도 홈페이지는 더 필요해졌습니다. AI는 홈페이지 같은 '공식 정보'를 읽고 답을 쓰고, 답을 본 손님은 확인하러 결국 가게 사이트를 엽니다.
 - [GEO 뜻 AI 검색 최적화](https://webstudio-4e9.pages.dev/geo-optimization/): GEO는 Generative Engine Optimization, 곧 챗GPT·네이버 AI 브리핑·구글 AI 개요 같은 AI 검색의 답 안에 우리 가게가 인용되도록 준비하는 일입니다. 작은 가게도 지금 할 수 있습니다.
+- [AI가 우리 업체 추천하게 하는 법](https://webstudio-4e9.pages.dev/ai-recommend-my-business/): 챗GPT나 네이버 AI 브리핑이 우리 업체를 추천하려면, AI가 읽을 수 있는 곳에 업체 정보가 정확하게 있고, 여러 곳에서 같은 내용으로 확인되어야 합니다. 홈페이지는 그 중심이 되는 '공식 정보'입니다.
+- [비대면 홈페이지 제작](https://webstudio-4e9.pages.dev/remote-homepage-making/): 홈페이지는 만나지 않고도 충분히 만들 수 있습니다. 전화로 가게 이야기를 듣고, 문자로 사진을 받고, 휴대폰으로 시안을 확인하면 됩니다. 웹 스튜디오는 모든 작업을 비대면으로 전국 어디서나 진행합니다.
+- [100만원 이하 홈페이지 제작](https://webstudio-4e9.pages.dev/homepage-under-1m/): 100만원 이하로도 소상공인에게 필요한 홈페이지는 충분히 만들 수 있습니다. 웹 스튜디오는 29만원, 59만원, 89만원 세 가지로 나눠 두었고, 매달 내는 관리비는 필수가 아닙니다.
 - [홈페이지 문의 늘리는 법](https://webstudio-4e9.pages.dev/more-phone-calls/): 방문자는 있는데 전화가 안 온다면, 디자인보다 '연락하는 길'을 먼저 점검해야 합니다.
 
 ## 전체 안내
@@ -459,3 +475,7 @@
 - [30만원 홈페이지 제작 어디까지](https://webstudio-4e9.pages.dev/homepage-300k/)
 - [홈페이지 직접 수정 가능할까](https://webstudio-4e9.pages.dev/edit-homepage-myself/)
 - [AI 검색 시대 홈페이지 필요할까](https://webstudio-4e9.pages.dev/homepage-in-ai-era/)
+- [웹 스튜디오 소개](https://webstudio-4e9.pages.dev/webstudio-about/)
+- [비대면 홈페이지 제작](https://webstudio-4e9.pages.dev/remote-homepage-making/)
+- [100만원 이하 홈페이지 제작](https://webstudio-4e9.pages.dev/homepage-under-1m/)
+- [AI가 우리 업체 추천하게 하는 법](https://webstudio-4e9.pages.dev/ai-recommend-my-business/)

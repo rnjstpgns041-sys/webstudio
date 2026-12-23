@@ -2,4 +2,22 @@ User-agent: *
 Allow: /
 Disallow: /stats/
 Disallow: /api/
+
+# AI 검색·답변 서비스도 사이트를 읽을 수 있게 허용
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: Yeti
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /stats/
+Disallow: /api/
+
 Sitemap: https://webstudio-4e9.pages.dev/sitemap.xml

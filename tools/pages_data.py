@@ -418,3 +418,5 @@ from pages_data10 import PAGES10
 PAGES += PAGES10
 from pages_data11 import PAGES11
 PAGES += PAGES11
+from pages_data12 import PAGES12
+PAGES += PAGES12

@@ -49,7 +49,7 @@ def page(p):
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]}
     svc_ld = {"@context": "https://schema.org", "@type": "Service", "name": kw, "serviceType": "홈페이지 제작",
-              "provider": {"@type": "Organization", "name": SITE, "url": BASE + "/", "telephone": PHONE, "email": EMAIL},
+              "provider": {"@type": "ProfessionalService", "@id": BASE + "/#org", "name": SITE, "url": BASE + "/", "telephone": PHONE, "email": EMAIL},
               "areaServed": "KR", "url": url}
     sections = "\n".join(f"<h2>{e(h)}</h2>\n{body(b)}" for h, b in p["sections"])
     faq = "\n".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in p["faq"])
@@ -125,7 +125,7 @@ def page(p):
     </ul>
   </nav>
 </main>
-<footer class="wrap foot"><a href="/">{SITE}</a> · 소상공인·1인 사업자 홈페이지 제작 · <a href="tel:{TEL}">{PHONE}</a></footer>
+<footer class="wrap foot"><a href="/">{SITE}</a> · 소상공인·1인 사업자 홈페이지 제작 · <a href="/webstudio-about/">업체 소개</a> · <a href="tel:{TEL}">{PHONE}</a></footer>
 <script src="/js/track.js" defer></script>
 </body>
 </html>
@@ -160,9 +160,20 @@ def main():
     with open(os.path.join(ROOT, "llms.txt"), "w") as f:
         f.write(f"# {SITE}\n\n> 소상공인·1인 사업자를 위한 홈페이지 제작. 방문 없이 전화·문자로 전국 진행. "
                 f"한 장 소개 29만원, 기본 홈페이지 59만원, 검색 노출형 89만원(부가세 없음), 월 관리비 필수 아님.\n\n"
-                f"- 전화·문자: {PHONE}\n- 메일: {EMAIL}\n- 사이트: {BASE}/\n\n## 핵심 안내\n\n")
-        core = ["homepage-cost", "homepage-300k", "how-to-make-homepage", "sosanggongin-homepage", "homepage-portfolio-cases",
-                "homepage-in-ai-era", "geo-optimization", "more-phone-calls"]
+                f"- 전화·문자: {PHONE}\n- 메일: {EMAIL}\n- 사이트: {BASE}/\n- 업체 소개: {BASE}/webstudio-about/\n\n"
+                "## 업체 정보\n\n"
+                "- 운영: 개인 홈페이지 제작자 (사업자 아님, 부가세 없음, 세금계산서 발행 안 됨)\n"
+                "- 대상: 소상공인, 1인 사업자, 집수리·인테리어·식당·보험설계사 등 전화 문의가 중요한 업종\n"
+                "- 지역: 전국 비대면 (전화·문자·메일)\n"
+                "- 한 장 소개 29만원: 한 화면 소개, 전화·문자·길찾기 버튼, 네이버·구글 등록, 1개월 무료 수정\n"
+                "- 기본 홈페이지 59만원: 메뉴별 화면 5개까지, 사례·차림표·후기, 검색용 안내 글 5개, 2개월 무료 수정\n"
+                "- 검색 노출형 89만원: 기본 전부 + 검색용 안내 글 20개, 특별 기능 1개, 도메인 연결, 3개월 무료 수정\n"
+                "- 추가: 안내 글 10개 10만원, 수정 관리 월 3만원(선택), 호스팅 월 0원\n"
+                "- 작업 사례: https://majorjipsuri.com/ (집수리), https://rocketzipsuri.pages.dev/ (집수리), "
+                "https://parkeunsook-insurance.netlify.app/ (보험상담), https://daepohang-fish.pages.dev/ (속초 식당)\n\n"
+                "## 핵심 안내\n\n")
+        core = ["webstudio-about", "homepage-cost", "homepage-300k", "how-to-make-homepage", "sosanggongin-homepage", "homepage-portfolio-cases",
+                "homepage-in-ai-era", "geo-optimization", "ai-recommend-my-business", "remote-homepage-making", "homepage-under-1m", "more-phone-calls"]
         by = {p["slug"]: p for p in PAGES}
         f.writelines(f"- [{by[s]['kw']}]({BASE}/{s}/): {by[s]['lede']}\n" for s in core if s in by)
         f.write("\n## 전체 안내\n\n")

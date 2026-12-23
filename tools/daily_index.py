@@ -13,7 +13,7 @@ PER_GROUP = 10
 
 # 홈페이지를 '맡기려는' 사람이 찾는 말. 위에 있을수록 먼저 보낸다.
 CORE = [
-    "homepage-cost", "website-making-company", "homepage-agency-recommend", "store-homepage-making",
+    "webstudio-about", "ai-recommend-my-business", "remote-homepage-making", "homepage-under-1m", "homepage-cost", "website-making-company", "homepage-agency-recommend", "store-homepage-making",
     "sosanggongin-homepage", "homepage-quote", "homepage-300k", "homepage-outsourcing", "homepage-freelancer",
     "choose-homepage-agency", "cheap-homepage-caution", "no-monthly-fee-homepage", "one-page-homepage",
     "solo-business-homepage", "sole-proprietor-homepage", "company-homepage", "how-to-make-homepage",
